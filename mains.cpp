@@ -11,7 +11,7 @@ void printNumber(unsigned short int x)
     {
         cout << ((x >> i) & 1u);
 
-        if (i > 0 && i % 4 == 0)
+        if (i > 0 && i % 2 == 0) //делить на 2
             cout << ' ';
     }
 
